@@ -91,7 +91,7 @@
     "lint": "eslint ./",
     "test": "jest --forceExit",
     "test:unit": "jest --testPathIgnorePatterns='e2e.test.js$' --forceExit",
-    "test:e2e": "jest --testNamePattern='e2e.test.js$' --forceExit",
+    "test:e2e": "jest --testMatch='**/*.e2e.test.js' --forceExit",
     "snapshot": "jest --updateSnapshot"
   },
   "husky": {
